@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Prachi Singh Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      margin: 0;
+      transition: background 0.3s, color 0.3s;
+    }
+    .bg-gray-900 { background: #18181b; }
+    .text-white { color: #fff; }
+    .bg-white { background: #fff; }
+    .text-gray-900 { color: #18181b; }
+    .shadow-md { box-shadow: 0 2px 8px #0002; }
+    .sticky { position: sticky; top: 0; }
+    .z-50 { z-index: 50; }
+    .backdrop-blur-lg { backdrop-filter: blur(8px); }
+  .bg-opacity-70 { background: rgba(24,24,27,0.7); }
+  .relative { position: relative; }
+  .absolute { position: absolute; }
+  .right-8 { right: 2rem; }
+  .bottom-6 { bottom: 1.5rem; }
+  .flex { display: flex; }
+  .justify-center { justify-content: center; }
+    .justify-between { justify-content: space-between; }
+    .items-center { align-items: center; }
+  .px-8 { padding-left: 2rem; padding-right: 2rem; }
+  .text-xl { font-size: 1.25rem; }
+    .py-6 { padding-top: 1.5rem; padding-bottom: 1.5rem; }
+    .rounded-full { border-radius: 9999px; }
+    .hover-bg-gray-700:hover { background: #27272a; }
+    .hover-text-yellow-300:hover { color: #fde047; }
+    .transition { transition: all 0.2s; }
+    .min-h-screen { min-height: 100vh; }
+    .flex-col { flex-direction: column; }
+    .text-center { text-align: center; }
+    .text-3xl { font-size: 2rem; }
+    .text-4xl { font-size: 2.5rem; }
+    .font-bold { font-weight: bold; }
+    .mb-4 { margin-bottom: 1rem; }
+    .mb-12 { margin-bottom: 3rem; }
+    .max-w-2xl { max-width: 42rem; }
+    .text-lg { font-size: 1.125rem; }
+    .opacity-80 { opacity: 0.8; }
+    .py-20 { padding-top: 5rem; padding-bottom: 5rem;  align-items: center;}
+    .grid { display: grid; }
+    .grid-cols-2 { grid-template-columns: repeat(2, 1fr); }
+    .sm-grid-cols-3 { grid-template-columns: repeat(3, 1fr); }
+    .md-grid-cols-6 { grid-template-columns: repeat(6, 1fr); }
+    .gap-6 { gap: 1.5rem; }
+    .p-4 { padding: 1rem; }
+    .rounded-2xl { border-radius: 1rem; }
+    .border { border: 1px solid #e5e7eb; }
+    .hover-scale-105:hover { transform: scale(1.05); }
+    .cursor-pointer { cursor: pointer; }
+    @media (min-width: 640px) {
+      .sm-grid-cols-3 { grid-template-columns: repeat(3, 1fr); }
+    }
+    @media (min-width: 768px) {
+      .md-grid-cols-6 { grid-template-columns: repeat(6, 1fr); }
+    }
+  </style>
+</head>
+<body class="bg-gray-900 text-white">
+  <!-- Header -->
+  <header class="flex justify-between items-center px-8 py-6 shadow-md sticky top-0 z-50 bg-opacity-70 backdrop-blur-lg">
+    <h1 class="text-3xl font-bold" id="main-title">Prachi Singh</h1>
+    <button id="darkToggle" class="p-2 rounded-full hover-bg-gray-700 hover-text-yellow-300 transition" aria-label="Toggle dark mode">
+      <span id="darkIcon">🌞</span>
+    </button>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="min-h-screen flex flex-col justify-center items-center text-center px-6">
+    <h2 class="text-4xl font-bold mb-4" id="hero-title">Enthusiast Developer | Aspiring Tech Coder | Loves to Code</h2>
+    <p class="max-w-2xl text-lg opacity-80">
+      I’m currently a 2nd-year student at Pranveer Singh Institute of Technology, passionate about coding and exploring technology.
+    </p>
+  </section>
+
+  <!-- Skills Section -->
+  <section class="py-20 px-8" id="skills">
+    <h3 class="text-3xl font-bold text-center mb-12">Skills</h3>
+    <div class="grid grid-cols-2 sm-grid-cols-3 md-grid-cols-6 gap-6 text-center">
+      <div class="p-4 rounded-2xl shadow-md border hover-scale-105 transition cursor-pointer">Java</div>
+      <div class="p-4 rounded-2xl shadow-md border hover-scale-105 transition cursor-pointer">Python</div>
+      <div class="p-4 rounded-2xl shadow-md border hover-scale-105 transition cursor-pointer">HTML</div>
+      <div class="p-4 rounded-2xl shadow-md border hover-scale-105 transition cursor-pointer">CSS</div>
+      <div class="p-4 rounded-2xl shadow-md border hover-scale-105 transition cursor-pointer">C</div>
+      <div class="p-4 rounded-2xl shadow-md border hover-scale-105 transition cursor-pointer">C++</div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section class="py-20 px-8" id="projects">
+    <h3 class="text-3xl font-bold text-center mb-12">Projects</h3>
+    <div class="text-center opacity-80">Project details coming soon...</div>
+  </section>
+
+  <!-- Education Section -->
+  <section class="py-20 px-8 flex items-center justify-center min-h-screen" id="education">
+    <h3 class="text-3xl font-bold text-center mb-12">Education</h3>
+    <div class="max-w-2xl mx-auto p-6 rounded-2xl shadow-md border text-center flex flex-col items-center justify-center">
+      <h4 class="text-xl font-bold">Pranveer Singh Institute of Technology</h4>
+      <p class="opacity-80">Bachelor of Technology | 2nd Year</p>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="py-20 px-8 text-center" id="contact">
+    <h3 class="text-3xl font-bold mb-6">Contact Me</h3>
+    <div class="flex flex-col gap-4 items-center">
+      <a href="mailto:prachisingh0544@gmail.com" class="hover:underline">prachisingh0544@gmail.com</a>
+      <a href="https://www.linkedin.com/in/prachi-singh-9070a1310" target="_blank" class="hover:underline">LinkedIn</a>
+      <a href="https://github.com/prachisingh9-alt" target="_blank" class="hover:underline">GitHub</a>
+    </div>
+  </section>
+
+  <footer class="py-6 text-center opacity-70 text-sm border-t">© {new Date().getFullYear()} Prachi Singh. All Rights Reserved.</footer>
+
+  <script>
+    // Dark mode toggle
+    const darkToggle = document.getElementById('darkToggle');
+    const darkIcon = document.getElementById('darkIcon');
+    const body = document.body;
+    let darkMode = true;
+    darkToggle.onclick = function() {
+      darkMode = !darkMode;
+      if (darkMode) {
+        body.classList.add('bg-gray-900', 'text-white');
+        body.classList.remove('bg-white', 'text-gray-900');
+        darkIcon.textContent = '🌞';
+      } else {
+        body.classList.remove('bg-gray-900', 'text-white');
+        body.classList.add('bg-white', 'text-gray-900');
+        darkIcon.textContent = '🌙';
+      }
+    };
+    // Simple fade-in animation for hero and skills
+    window.addEventListener('DOMContentLoaded', () => {
+      document.getElementById('hero-title').style.opacity = 0;
+      setTimeout(() => {
+        document.getElementById('hero-title').style.transition = 'opacity 1s';
+        document.getElementById('hero-title').style.opacity = 1;
+      }, 200);
+      document.querySelectorAll('#skills .p-4').forEach((el, i) => {
+        el.style.opacity = 0;
+        setTimeout(() => {
+          el.style.transition = 'opacity 0.7s';
+          el.style.opacity = 1;
+        }, 500 + i * 120);
+      });
+    });
+  </script>
+</body>
+</html>

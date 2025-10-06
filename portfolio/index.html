@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Your Name — Software Engineer</title>
+  <meta name="description" content="Software Engineer crafting fast, accessible, and animated web experiences. Full‑stack with a focus on product quality and real business outcomes." />
+  <meta name="robots" content="index,follow" />
+  <meta name="theme-color" content="#0f172a" />
+  <meta name="color-scheme" content="light dark" />
+
+  <!-- Open Graph / Twitter -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Your Name — Software Engineer" />
+  <meta property="og:description" content="Software Engineer crafting fast, accessible, and animated web experiences." />
+  <meta property="og:url" content="https://your-domain.com/" />
+  <meta property="og:image" content="https://dummyimage.com/1200x630/0f172a/e2e8f0&text=Your+Name+—+Software+Engineer" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Your Name — Software Engineer" />
+  <meta name="twitter:description" content="Software Engineer crafting fast, accessible, and animated web experiences." />
+  <meta name="twitter:image" content="https://dummyimage.com/1200x630/0f172a/e2e8f0&text=Your+Name+—+Software+Engineer" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Favicon -->
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="mask-icon" href="assets/favicon.svg" color="#6366f1" />
+
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- GSAP for animations -->
+  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" data-header>
+    <div class="container header-inner">
+      <a class="brand" href="#home" aria-label="Go to home">Your Name</a>
+      <nav class="nav" aria-label="Primary">
+        <a class="nav-link" href="#about">About</a>
+        <a class="nav-link" href="#skills">Skills</a>
+        <a class="nav-link" href="#experience">Experience</a>
+        <a class="nav-link" href="#projects">Projects</a>
+        <a class="nav-link" href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section id="home" class="hero section">
+      <div class="hero-bg" aria-hidden="true">
+        <span class="orb orb-1"></span>
+        <span class="orb orb-2"></span>
+        <span class="orb orb-3"></span>
+      </div>
+      <div class="container hero-inner">
+        <div class="intro">
+          <p class="eyebrow reveal">Software Engineer • Product-Minded • Animation Enthusiast</p>
+          <h1 class="headline reveal">I design and build polished products that feel fast.</h1>
+          <p class="subhead reveal">I specialize in performant, accessible interfaces with delightful motion. I merge design taste with engineering rigor to ship features that move the needle.</p>
+          <div class="cta-row reveal">
+            <a class="btn btn-primary" href="#projects">View Work</a>
+            <a class="btn btn-ghost" href="#contact">Get in touch</a>
+          </div>
+          <ul class="stats reveal" aria-label="Key metrics">
+            <li><strong>6+ years</strong><span>experience</span></li>
+            <li><strong>25+ features</strong><span>shipped to production</span></li>
+            <li><strong>40% faster</strong><span>UX wins on key flows</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="container">
+        <header class="section-header">
+          <h2 class="section-title reveal">About</h2>
+          <p class="section-kicker reveal">A short story about how I work</p>
+        </header>
+        <div class="about-grid">
+          <p class="lead reveal">I’m a full‑stack engineer focused on crafting elegant, robust interfaces that scale. I partner closely with design and product to iterate quickly, validate with real users, and ship with quality.</p>
+          <ul class="bullets">
+            <li class="reveal">I turn fuzzy problem statements into clear, testable execution plans.</li>
+            <li class="reveal">I build reusable component systems with motion that reinforces hierarchy and intent.</li>
+            <li class="reveal">I prioritize a11y, performance budgets, and maintainable code over gimmicks.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section">
+      <div class="container">
+        <header class="section-header">
+          <h2 class="section-title reveal">Skills</h2>
+          <p class="section-kicker reveal">What I use to ship</p>
+        </header>
+        <ul class="tag-list" aria-label="Skills">
+          <li class="tag reveal">TypeScript</li>
+          <li class="tag reveal">React</li>
+          <li class="tag reveal">Next.js</li>
+          <li class="tag reveal">Node.js</li>
+          <li class="tag reveal">CSS/GSAP Motion</li>
+          <li class="tag reveal">Accessibility</li>
+          <li class="tag reveal">GraphQL/REST</li>
+          <li class="tag reveal">Postgres</li>
+          <li class="tag reveal">AWS</li>
+          <li class="tag reveal">CI/CD</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="experience" class="section">
+      <div class="container">
+        <header class="section-header">
+          <h2 class="section-title reveal">Experience</h2>
+          <p class="section-kicker reveal">Selected roles and outcomes</p>
+        </header>
+        <div class="cards">
+          <article class="card reveal">
+            <header class="card-header">
+              <h3>Senior Frontend Engineer · ProductCo</h3>
+              <span class="meta">2022 — Present</span>
+            </header>
+            <ul class="card-points">
+              <li>Led redesign of checkout; improved conversion by <strong>13.7%</strong> via performance, clarity, and motion.</li>
+              <li>Built component library with tokens + animations; reduced UI bugs by <strong>42%</strong>.</li>
+              <li>Partnered with research to validate variants; shipped in 6 weeks.</li>
+            </ul>
+          </article>
+
+          <article class="card reveal">
+            <header class="card-header">
+              <h3>Full‑Stack Engineer · DataStart</h3>
+              <span class="meta">2019 — 2022</span>
+            </header>
+            <ul class="card-points">
+              <li>Shipped analytics features used by <strong>50k+</strong> MAUs with <strong>p95 &lt; 400ms</strong>.</li>
+              <li>Designed event pipeline; cut infra costs by <strong>28%</strong>.</li>
+              <li>Mentored 3 engineers; introduced performance budgets and code review guide.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <div class="container">
+        <header class="section-header">
+          <h2 class="section-title reveal">Projects</h2>
+          <p class="section-kicker reveal">A few things I’m proud of</p>
+        </header>
+        <div class="project-grid">
+          <a class="project-card reveal" href="#" aria-label="Open project: Motion UI Kit">
+            <div class="project-media" aria-hidden="true"></div>
+            <div class="project-body">
+              <h3 class="project-title">Motion UI Kit</h3>
+              <p class="project-desc">A set of production‑ready animation primitives (enter, exit, gesture) for React.</p>
+              <span class="project-tags">React · GSAP · A11y</span>
+            </div>
+          </a>
+          <a class="project-card reveal" href="#" aria-label="Open project: Insight Dashboard">
+            <div class="project-media" aria-hidden="true"></div>
+            <div class="project-body">
+              <h3 class="project-title">Insight Dashboard</h3>
+              <p class="project-desc">Realtime metrics with optimistic updates, virtualized lists, and offline cache.</p>
+              <span class="project-tags">Next.js · WebSockets · SWR</span>
+            </div>
+          </a>
+          <a class="project-card reveal" href="#" aria-label="Open project: Commerce Checkout">
+            <div class="project-media" aria-hidden="true"></div>
+            <div class="project-body">
+              <h3 class="project-title">Commerce Checkout</h3>
+              <p class="project-desc">High‑conversion checkout with form heuristics, inline validation, and motion.</p>
+              <span class="project-tags">TypeScript · Node · UX</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container">
+        <header class="section-header">
+          <h2 class="section-title reveal">Contact</h2>
+          <p class="section-kicker reveal">Let’s build something great</p>
+        </header>
+        <div class="contact-panel reveal">
+          <p class="lead">I’m available for senior frontend roles and select consulting engagements. I typically reply within 24 hours.</p>
+          <div class="contact-actions">
+            <a class="btn btn-primary" href="mailto:you@example.com">Email me</a>
+            <a class="btn btn-ghost" href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Your Name. All rights reserved.</p>
+      <div class="socials" aria-label="Social links">
+        <a class="social" href="https://github.com/" target="_blank" rel="noopener" aria-label="GitHub">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a12 12 0 0 0-3.79 23.4c.6.11.82-.26.82-.58v-2.02c-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.35-1.76-1.35-1.76-1.1-.76.08-.75.08-.75 1.22.09 1.86 1.25 1.86 1.25 1.08 1.85 2.83 1.31 3.52 1 .11-.78.42-1.31.76-1.61-2.67-.3-5.47-1.33-5.47-5.94 0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.52.12-3.18 0 0 1-.32 3.3 1.23a11.4 11.4 0 0 1 6 0c2.3-1.55 3.3-1.23 3.3-1.23.66 1.66.25 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.62-2.8 5.63-5.48 5.93.43.37.81 1.1.81 2.22v3.29c0 .32.21.69.82.58A12 12 0 0 0 12 .5z"/></svg>
+        </a>
+        <a class="social" href="https://www.linkedin.com/" target="_blank" rel="noopener" aria-label="LinkedIn">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5.001 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.64h.05c.53-1 1.85-2.06 3.81-2.06 4.08 0 4.84 2.69 4.84 6.19V21h-4v-5.52c0-1.32-.02-3.01-1.84-3.01-1.84 0-2.12 1.43-2.12 2.91V21H9z"/></svg>
+        </a>
+        <a class="social" href="https://x.com/" target="_blank" rel="noopener" aria-label="X">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2H21l-6.54 7.48L22 22h-6.828l-4.36-5.702L5.7 22H3l7.06-8.072L2 2h6.913l4.108 5.41L18.244 2zm-1.194 18h1.86L8.07 4H6.138l10.912 16z"/></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
